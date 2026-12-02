@@ -1,6 +1,6 @@
-# Hanukkah 5739 [0]
+# Hanukkah 5739
 
-From the sicha of Motzei Shabbos Kodesh, Parshas Mikeitz, 5739
+From the sicha of Motzei Shabbos Kodesh, Parshas Mikeitz, 5739 [0]
 
 Translated into English by Gavriel Tsioni, **GRT** is my explanation of the sicha.
 
